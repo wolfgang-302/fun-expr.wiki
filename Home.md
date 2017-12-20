@@ -45,3 +45,4 @@ instead of
 
 `f(2)`
 
+More examples how to use `Function_from_Expression` can be found in the `docs`-section of this repo.
